@@ -69,7 +69,7 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 
 | Item | Buy | Price | Link | Notes |
 |---|---|---|---|---|
-| ESP32-S3 devkit | Hosyond N16R8 3-pack | $18.99 | https://www.amazon.com/dp/B0F5QCK6X5 | spares for other projects |
+| ESP32-S3 devkit | Hosyond N16R8 3-pack | $18.99 | https://www.amazon.com/dp/B0F5QCK6X5 | spares for other projects. **Zero-$ alt:** duck's 2nd DevKitC-32E is likely spare (Heltec V3 took the handheld role) — works as base brain with ~zero GPIO slack (needs ~26 pins, classic ESP32 has ~25 usable; 8 PCNT units though). S3 recommended for pin headroom |
 | DRV8871 drivers | 5-pack | $15.99 | https://www.amazon.com/dp/B0GF71LMRH | need 4, 5th is spare |
 | 3S LiPo 2200 mAh XT60 | OVONIC 35C | $34.99 | https://www.amazon.com/dp/B08R72ZF6N | in stock |
 | Balance charger | B6 AC 80W (1S–6S) | $37.60 | https://www.amazon.com/dp/B0G7H2JPL3 | low stock (16 left); cheap alt B0FPDJ5Q57 $16.99 |
