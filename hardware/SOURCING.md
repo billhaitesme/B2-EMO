@@ -4,7 +4,9 @@
 > Battery SETTLED: elxjar 11.1 V 5200 mAh 2-pack purchased (honest 2600/cell; weigh ~300 g on arrival, re-terminate MTA-100→XT60). POLENGHI Ali buy unnecessary.
 > CANCEL: JST-XH kit, MAX98357, 5 V buck (duck-covered, ~$35). Swap 22 AWG → 18 AWG. Soft: slide switches, WS2812 rings.
 > STILL TO ADD: 18 AWG silicone wire, 2× SR540/SS54 Schottky (≥3 A) for charge diode-OR. Separate orders: 686ZZ ×2 + M6 long kit + XIAO Sense ✓.
-> Remaining on AliExpress: JGA25-371 encoder 46RPM_12V ×4, 4 mm rod (ordered), misc per Norway strategy.
+> **ALIEXPRESS ORDERS PLACED 2026-08-10:** JGA25-371 encoder **46rpm/12V ×4** ✓ (Bringsmart, 429.80 kr), 4 mm × 450 mm rods ×5 ✓ (98.34 kr), POLENGHI 6800 15A-BMS pack + charger (181.63 kr), Kedanone 6800 pack + charger (196.38 kr).
+> Battery bake-off on arrival: weigh all four packs (elxjar ×2 + POLENGHI + Kedanone; ~300 g = honest 2P), load-test, best → droid, 2nd → hot spare, worst → bench. Kedanone = cancel candidate if trimming (no BMS spec stated).
+> **SOURCING 100% COMPLETE** pending: 3 Amazon cancels, 18 AWG wire, 2× SR540 Schottky.
 
 > **SHIPPING TO NORWAY (decided 2026-08-10):** don't ship these US listings internationally — per-item
 > import/shipping fees (~$14/parcel) roughly double the budget. Use this sheet as the **spec sheet**
