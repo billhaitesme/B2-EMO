@@ -26,19 +26,29 @@ Stock quantities verified against the Boxandloop guide BOM (pp. 8–13).
 
 - [ ] 25–35 kg·cm digital standard servo ×2 (DS3225/DS3235-class) — body extension + wheel splay
 - [ ] 10–20 kg·cm standard servo ×2 (MG996R/DS3218-class) — neck + face
-- [ ] 25 mm gearmotor ×4 (25GA/JGA25-370, 12 V, ~40–80 RPM)
+- [ ] 25 mm gearmotor ×4 — **JGA25-371 WITH hall encoders**, 12 V, ~40–80 RPM (encoder version, for odometry)
 
 ## Electronics
 
-- [ ] ESP32-S3 devkit ×1
+- [ ] ESP32-S3 devkit ×1 (base brain: PWM, encoders, failsafe)
 - [ ] DRV8871 motor driver breakout ×4
 - [ ] 3S LiPo 2200 mAh+ ×1 (+ charger)
 - [ ] 6 V / 10 A UBEC (servo rail) ×1
-- [ ] 5 V buck for logic ×1
-- [ ] 10 mm LED (eye) ×1
+- [ ] 5 V / 3 A buck (logic + Pi) ×1
 - [ ] 3-pin slide switches ×3
 - [ ] Silicone hookup wire + JST-XH kit + small zipties
-- [ ] Optional: USB-C module (cosmetic charge port), ToF sensor (VL53L1X) + IMU for autonomy phase
+- [ ] Optional: USB-C module (cosmetic charge port)
+
+## Senses & voice (head Pi + A/V)
+
+- [ ] Raspberry Pi Zero 2 W ×1 (head brain) + microSD
+- [ ] Pi Camera Module 3 ×1 + short CSI ribbon (Zero-size connector)
+- [ ] LED ring for eye glow around lens (e.g. small NeoPixel ring) ×1
+- [ ] ICS-43434 (or SPH0645) I2S MEMS mic breakout ×1
+- [ ] MAX98357A I2S amp ×1 + 40 mm 3 W speaker ×1 (mounted in tub)
+- [ ] VL53L5CX multizone ToF breakout ×1 (front obstacle sensing)
+- [ ] BNO085 IMU breakout ×1 (tilt → auto-retract; tip-over protection)
+- [ ] INA219 current/voltage sensor ×1 (stall detection, battery monitor)
 
 ## Consumables
 

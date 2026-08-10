@@ -91,10 +91,16 @@ Fit notes: 2× ES08MA pocket ≈ 46×23×48 — a standard servo (≈40×20×40)
 
 Stock architecture (Feather M0 LoRa + Motor FeatherWing + LoRa remote) can't drive the bigger motors and you want autonomy anyway. Replace wholesale; the receiver sketch in the guide (p.18–23) documents the exact control behavior to reimplement (channel smoothing, omni mode, 6-channel CSV protocol).
 
-- **Brain:** ESP32-S3 devkit — WiFi link to the host (OMEGA-ARC integration point), enough PWM for 4 servos + 4 motor drivers. (Later option: swap to Pi Zero 2 W + PCA9685 if onboard camera/compute wanted.)
+Two-brain split (mirrors the stock design, which put the Feather M0 in the head):
+
+- **Base brain:** ESP32-S3 devkit — realtime PWM for 4 servos + 4 motor drivers, encoder counting, failsafe. Receives 6-channel UDP frames (from host or head Pi).
+- **Head brain (senses + voice):** Pi Zero 2 W in the head — streams camera + mic to the host, plays TTS audio back. Only power + 2 speaker wires cross the rotating neck (no camera ribbon through the joint). All AI stays host-side (OMEGA-ARC): the droid is a webcam-with-wheels to the host.
+- **Camera:** Pi Camera Module 3 behind the `Pupil` (bore is generous at 200%); eye LED becomes a ring around the lens.
+- **Mic:** ICS-43434 I2S MEMS behind the face grille. **Speaker:** 40 mm 3 W driver + MAX98357A I2S amp in the tub (voice from the body, show-accurate).
+- **Sensors:** VL53L5CX multizone ToF front (obstacles), BNO085 IMU (**tilt → auto-retract body**: extension raises CG, this is the tip-over protection), hall **encoder versions of the gearmotors** (odometry), INA219 (stall detection + battery monitor). ToF/IMU/INA219 on the ESP32's I2C; encoders to ESP32 GPIO.
 - **Motor drivers:** 4× DRV8871 (3.6 A) — one per gearmotor, PWM+DIR from ESP32.
-- **Power:** 3S LiPo 2200 mAh+ → motors via drivers at pack voltage; **6 V / 10 A UBEC** for the servo rail (two 25 kg servos can pull 2–3 A each under load); small buck to 5 V for logic. Replaces the 4×AAA + 400/1200 mAh LiPos entirely.
-- **Eye:** 10 mm LED (or small COB) in place of the 5 mm.
+- **Power:** 3S LiPo 2200 mAh+ → motors via drivers at pack voltage; **6 V / 10 A UBEC** for the servo rail (two 25 kg servos can pull 2–3 A each under load); **5 V / 3 A buck** for logic + Pi (Pi Zero 2 W + camera + audio needs ~1.5 A headroom). Replaces the 4×AAA + 400/1200 mAh LiPos entirely.
+- **Eye:** LED ring around the camera lens (replaces the single 5 mm LED).
 - Keep: 3-pin slide switches (×3), USB-C module only if you want the charge-port look; wiring in silicone hookup wire + JST-XH instead of 1.5 mm JST.
 - **Control staging:** phase 1 = WiFi "virtual remote" (gamepad/PC sends the 6-channel values; ESP32 runs a port of the stock receiver logic). Phase 2 = autonomy: host-side brain (OMEGA-ARC) streams the same channel commands; add ToF/IMU on the ESP32's I2C when ready.
 
