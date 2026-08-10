@@ -53,7 +53,7 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 
 | Item | Buy | Qty | Price | Link | Notes |
 |---|---|---|---|---|---|
-| 25 kg digital servos | DS3225 **4-pack** | 1 | $51.99 | https://www.amazon.com/dp/B0D6RFFLPK | low stock (13 left). One SKU for all 4 positions (ext, splay, neck, face) — head pair is overkill but commonality wins |
+| **35 kg digital servos** (all 4 positions) | DS3235MG **2-pack ×2** | 2 packs | $30.99/pk | https://www.amazon.com/dp/B0G7JP3YR8 | in stock; 4.8–6.8 V ✓ 6 V rail. $10 over the DS3225 4-pack buys margin past the ×16 worst case on the extension axis (math audit, plan §5). Superseded alt: DS3225 4-pack B0D6RFFLPK $51.99 |
 | Drive motors | **JGA25-371 encoder, select "60RPM_12V"** | **4** | $21.86 ea | https://www.amazon.com/dp/B0H4LLW2F4 | in stock, ships 4–5 days. MUST pick the 60RPM_12V variant |
 
 ## Power & control electronics
