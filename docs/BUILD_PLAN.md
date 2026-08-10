@@ -117,6 +117,12 @@ Two-brain split (mirrors the stock design, which put the Feather M0 in the head)
 - Keep: 3-pin slide switches (×3), USB-C module only if you want the charge-port look; wiring in silicone hookup wire + JST-XH instead of 1.5 mm JST.
 - **Control staging:** phase 1 = WiFi "virtual remote" (gamepad/PC sends the 6-channel values; ESP32 runs a port of the stock receiver logic). Phase 2 = autonomy: host-side brain (OMEGA-ARC) streams the same channel commands; add ToF/IMU on the ESP32's I2C when ready.
 
+## 6b. Head refinements (from Baddeley's "B2EMO Head design overview" + Printed Droid KB)
+
+- **Adopt now (free):** keep head shells hollowed/light (less servo load + less backlash lever), and add a **friction-damping ring** (felt/hook-and-loop, Baddeley's trick) at the neck interface — our doubled clearances at 200% amplify head wobble exactly where he engineered it out.
+- **Expressiveness order of operations:** 2-DOF head + host-side motion timing (easing, hesitation, slow droops via OMEGA-ARC) first — software soul before hardware axes.
+- **Parked upgrade — 3rd DOF (roll/lean):** the "puppy tilt" that carries B2's screen acting; contained mod between Face Mount and face gear plate. Study the Ferreira "Pro" head mechanism (Baddeley Patreon) when the walking droid is done.
+
 ## 7. Build order
 
 1. **Buy drivetrain hardware first** — shims/adapters get designed around measured parts.
