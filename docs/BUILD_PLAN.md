@@ -1,0 +1,116 @@
+# B2EMO RC Toy @ 200% — Autonomous Build Plan
+
+Base design: **B2EMO RC Toy by Boxandloop** (Thingiverse 6540278), scaled ×2.
+Result: body tub ~201 mm wide, footprint ~276 mm with boots (estimate — verify after base assembly). Larger than the Baddeley 1:3 (its Mid ring is ~125 mm); this one becomes the fully-articulated autonomous droid.
+
+Why 200%: every metric dimension doubles into another standard metric size — M2→M4, M3→M6, 2 mm rod→4 mm — so almost nothing needs remodeling, only shims and adapters.
+
+---
+
+## 1. Slicer rules (Anycubic slicer)
+
+- **Every robot part: exactly 200.000%, Uniform Scaling ON.** A part at 199% will not mesh with one at 200%. Re-check the % field on every import.
+- **Remote parts: do NOT scale** (it's handheld) — and if going straight to autonomy, skip the remote entirely (see §6).
+- Largest parts at 200%: Chest ~201 mm, Base ~189 mm (160×189), Face ~182 mm. Needs ≥ ~205 mm of bed in one axis; on a 298×164 resin plate the Chest fits oriented along X.
+- **Materials — DECIDED: all parts in tough/ABS-like resin** (M7 Max). Resin rules for the mechanism parts:
+  - Gears, Ext stages/arms, driveshafts, omni hubs/rollers, servo/motor mounts: **print 100% solid** — no hollowing or drain holes in load paths. Shells may be hollowed normally.
+  - **Do not over-cure** functional parts — over-curing embrittles tough resin; follow stated cure time, err short on gears.
+  - No supports on working surfaces (gear teeth, bearing pockets, spiral groove, roller bores); orient gears teeth-in-XY where possible.
+  - Resin shrink ~0.2–0.5% → tune with slicer XY compensation via the tolerance pair test.
+  - **Creep**: sustained loads deform resin over time — don't leave the body extended for hours; have autonomy settle/retract when idle.
+  - **Heat inserts DO NOT heat-set into resin (thermoset)** — epoxy the 7× M6 inserts into their pockets, or substitute captive M6 nuts.
+- **Tolerance test first, at 200%:** print `Ext_Gear_Spiral` + `Ext_2nd`. All designed clearances double (0.2 mm gaps become 0.4 mm), so expect *slop* rather than binding. If sloppy, apply −0.1 to −0.2 mm horizontal expansion (or ~100.5% XY-only on mating gear parts) and retest.
+- Decide stock vs. `STL_WearAndTear` weathered alternates (Base, Boot Bases/Covers, Chest, Hat, Lid, Shoulders, Tub) before printing visible parts.
+
+## 2. Printed parts (all at 200%, quantities from guide BOM p.8–10)
+
+Base 1 · Battery Lid 1 · Boot Base 2 · Boot Base Flip 2 · Boot Cover 2 · Boot Cover Flip 2 · Boot Mount Lower 1 + Flip 1 · Boot Mount Upper 1 + Flip 1 · Chest 1 · DC Gear 4 · Driveshaft A 1 · Driveshaft B 1 · Driveshaft Cover 1 · Driveshaft Servo Cover 1 · Driveshaft Servo Gear 1 · Ext 1st/2nd/3rd 1 ea · Ext Arm 4 · Ext Arm Short 4 · Ext Arm Spacer 2 · Ext Gear Spiral 1 · Ext Gear Spur 1 · Ext Mount 1 · Ext Servo Gear 1 · Ext Servo Mount 1 · Ext Wire Guide L/U 1 ea · Eye Cap 1 · Eye Cover 1 · Eyes 1 · Face 1 · Face Gear 1 · Face Mount 1 · Face Mount Clamp 2 · Face Power 1 · Face Servo Gear 1 · Face USB 1 · Guide Lower 4 · Guide Upper 4 · Guts Lower 1 · Guts Upper 1 · Hat 1 · Neck Servo Gear 1 · Omni Clamp 8 · Omni Hub 2 + Flip 2 · Pupil 1 · **Roller A 32 · Roller B 32 · Roller Mount 32** (the grind) · Shoulders 1 · Tub 1 · Wire Cover 1
+*(Skip: Remote Base, Remote Dial ×2, Remote Lid — unless building the stock remote at 100% for bring-up.)*
+
+Plus printed extras this plan adds: shim sleeves/rings for bearings and servo/motor pockets (design at assembly from measured gaps), 4→6 mm motor-shaft sleeves for DC Gears.
+
+## 3. Fasteners — stock BOM (guide p.11) doubled
+
+Diameter doubles, length doubles; nearest standard length in parentheses. Socket-cap (DIN912) recommended.
+
+| Stock | Qty | Buy at 200% |
+|---|---|---|
+| m2 nuts | 54 | M4 nuts ×54 |
+| m2×4 | 4 | M4×8 |
+| m2×6 | 7 | M4×12 |
+| m2×8 | 6 | M4×16 |
+| m2×10 | 26 | M4×20 |
+| m2×12 | 46 | M4×25 (24) |
+| m2×16 | 14 | M4×30 or 35 (32) |
+| m2×20 | 1 | M4×40 |
+| m3 nuts | 16 | M6 nuts ×16 |
+| m3 square nuts | 2 | M6 square nuts ×2 |
+| m3 spacers | 22 | M6 spacers/standoffs ×22 |
+| m3 heat inserts | 7 | M6 heat inserts ×7 |
+| m3×6 | 4 | M6×12 |
+| m3×8 | 2 | M6×16 |
+| m3×10 | 12 | M6×20 |
+| m3×12 | 8 | M6×25 (24) |
+| m3×14 | 3 | M6×30 (28) |
+| m3×16 | 6 | M6×30 or 35 (32) |
+| m3×18 | 4 | M6×35 (36) |
+| m3×20 | 5 | M6×40 |
+| m3×24 | 1 | M6×50 (48) |
+| m3×28 | 2 | M6×55 (56) |
+| m3 washers | (kit) | M6 washer kit |
+
+Practical: buy M4 and M6 assortment kits + the two M6 square nuts.
+
+## 4. Bearings & rods — stock (guide p.12–13) mapped to standard sizes
+
+| Stock | Qty | 2× target | Buy | Fit note |
+|---|---|---|---|---|
+| 2×5×2.3 (MR52) — omni rollers | 32 | 4×10×4.6 | **MR104ZZ** ×32 (buy 40) | near-perfect; 0.6 mm printed depth shim |
+| 3×7×3 (683) | 30 | 6×14×6 | **686ZZ** (6×13×5) ×30 | 0.5 mm wall ring + 1 mm depth shim |
+| 8×12×3.5 — driveshaft | 2 | 16×24×7 | **6802-2RS** (15×24×5) ×2 | sand/print shaft journal 16→15 mm; depth shim |
+| 15×10×4 — extension | 1 | 20×30×8 | **6704ZZ** (20×27×4) ×2 stacked = 8 mm | 1.5 mm printed ring in 30 mm pocket |
+| Thrust 8×19×2 — neck | 1 | 16×38×4 | **AXK1730 + 2× AS1730 washers** (17×30×4) | bore 17 clears 16 mm shaft; printed OD ring — verify at assembly |
+| Thrust 3×8×3.6 | 1 | 6×16×7.2 | **F6-14M** (6×14×5) | ring + depth shim — verify at assembly |
+| 4 mm steel balls | 12 | 8 mm | 8 mm steel balls ×12 | cheap, exact |
+| 2 mm rod, 450 mm | — | 4 mm rod | ~1 m of 4 mm steel rod | cut lengths double: 180→360, 130→260, 70→140, 66→132 (guide p.52–53 — confirm counts there at build time) |
+
+## 5. Actuators — the ×16 torque rule
+
+Mass scales ×8, lever arms ×2 → torque ≈ ×16 vs stock ES08MA (~1.7 kg·cm).
+
+| Stock | Role | Replace with |
+|---|---|---|
+| ES08MA II (body/extension) | lifts entire upper body + head | **25–35 kg·cm digital standard servo** (DS3225/DS3235-class). Highest-risk mechanism — spec generously, bench-test lift before shells go on. |
+| ES08MA II (wheels/splay) | splays boots against robot weight | same 25 kg·cm class |
+| ES08MA II ×2 (neck, face) | head articulation | MG996R/DS3218-class (10–20 kg·cm) |
+| N20 90:1 6 V 35 RPM ×4 | drive | **25 mm gearmotors** (25GA/JGA25-370, 12 V, ~40–80 RPM). Wheel dia doubles, so similar RPM ≈ similar-or-faster ground speed. |
+
+Fit notes: 2× ES08MA pocket ≈ 46×23×48 — a standard servo (≈40×20×40) fits with printed shims, no remodel. Printed gears index onto scaled micro-servo horns — adapt by bolting gears to standard round horns (drill the gear, M3 screws into horn). 25GA body (Ø24–25) ≈ the 2× N20 pocket; shaft is 4 mm vs the DC Gear's scaled 6 mm bore → printed/brass 4→6 sleeve.
+
+## 6. Electronics — go straight to the autonomy stack
+
+Stock architecture (Feather M0 LoRa + Motor FeatherWing + LoRa remote) can't drive the bigger motors and you want autonomy anyway. Replace wholesale; the receiver sketch in the guide (p.18–23) documents the exact control behavior to reimplement (channel smoothing, omni mode, 6-channel CSV protocol).
+
+- **Brain:** ESP32-S3 devkit — WiFi link to the host (OMEGA-ARC integration point), enough PWM for 4 servos + 4 motor drivers. (Later option: swap to Pi Zero 2 W + PCA9685 if onboard camera/compute wanted.)
+- **Motor drivers:** 4× DRV8871 (3.6 A) — one per gearmotor, PWM+DIR from ESP32.
+- **Power:** 3S LiPo 2200 mAh+ → motors via drivers at pack voltage; **6 V / 10 A UBEC** for the servo rail (two 25 kg servos can pull 2–3 A each under load); small buck to 5 V for logic. Replaces the 4×AAA + 400/1200 mAh LiPos entirely.
+- **Eye:** 10 mm LED (or small COB) in place of the 5 mm.
+- Keep: 3-pin slide switches (×3), USB-C module only if you want the charge-port look; wiring in silicone hookup wire + JST-XH instead of 1.5 mm JST.
+- **Control staging:** phase 1 = WiFi "virtual remote" (gamepad/PC sends the 6-channel values; ESP32 runs a port of the stock receiver logic). Phase 2 = autonomy: host-side brain (OMEGA-ARC) streams the same channel commands; add ToF/IMU on the ESP32's I2C when ready.
+
+## 7. Build order
+
+1. **Buy drivetrain hardware first** — shims/adapters get designed around measured parts.
+2. Tolerance pair at 200% → tune horizontal expansion.
+3. **Base subsystem** as proving ground: driveshaft + splay servo + ONE complete omni wheel (Omni Hub + 8 rollers + MR104s). Validate splay under load before printing the other 88 roller parts.
+4. Remaining omni wheels (the grind: 96 printed parts, 32 bearings).
+5. **Extension mechanism** with the 25 kg servo — bench-test lifting the real (weighed) upper-body mass before committing to shells.
+6. Head (neck/face servos, eye LED), then shells, then final assembly per guide Part 4.
+
+## 8. Open items / verify at assembly
+
+- Both thrust-bearing substitutions (§4) — pocket geometry judgement calls.
+- Servo horn → printed gear adapters (all four servos).
+- Rod segment counts from guide p.52–53.
+- Resin budget: 2× linear = ~8× volume, and mechanism parts print solid — expect several liters of tough resin total (unverified estimate; slice the plates for a real number).
+- Final assembled dimensions — measure after base assembly; expect roughly 280–300 mm tall (estimate).

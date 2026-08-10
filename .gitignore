@@ -1,0 +1,9 @@
+# slicer scenes/output stay with the printer folders
+*.pwscene
+*.pwmb
+*.stl
+*.step
+!cad/shims/*.stl
+!cad/shims/*.step
+__pycache__/
+*.pyc
