@@ -27,7 +27,8 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 
 | Item | Buy | Qty | Price | Link | Notes |
 |---|---|---|---|---|---|
-| **80 mm mecanum wheels ×4 (2L+2R)** | SmaringRobot set — **select "80mm Wheel + 5mm Coupling"**, NOT 97 mm | 1 set | ~$30–40 | (listing from Bill's screenshots 2026-08-10; 97mm variant showed 5 left) | replaces printed omni wheels + DC Gears — direct drive on JGA25 shaft. Add K&S 4 mm ID/5 mm OD brass tube (sleeve 4 mm D shaft to 5 mm coupling bore). Fit-check vs Boot_Cover |
+| **80 mm mecanum 4-pack w/ 4 mm couplings** (phase 1 wheels) | SmaringRobot — 4 mm-coupling variant, no sleeve needed | 1 set | $35.99 | https://www.amazon.com/dp/B0F9TJ194X | **low stock (4 left)**. Replaces printed omni wheels + DC Gears — direct drive on JGA25 shaft. Fit-check vs Boot_Cover. Splay = cosmetic; flat mecanum mixing |
+| 75 mm aluminum TRUE omni, ID 4 mm coupling (authenticity upgrade) | MiJunHD, sold per wheel | ×4 later if wanted | $40.39 ea | (Bill's screenshot 2026-08-10; In Stock, ships Aug 21–Sep 3) | drop-in swap for the mecanums (same 4 mm coupling, same coaxial mount) — restores the toy's real splay-to-glide mechanics. Best size match (+1.5 mm radius vs design) |
 | ~~MR104ZZ 4×10×4~~ | HOLD — only needed for printed rollers (fallback path) | — | $9.99/pk ×4 | https://www.amazon.com/dp/B09D3FQLYX | buy only if mecanum swap fails fit-check |
 | 686ZZ 6×13×5 | uxcell 10-pack | **3 packs** | $9.19/pk | https://www.amazon.com/dp/B0FSRSTZW2 | low stock (17 left) |
 | 6802-2RS 15×24×5 | 10-pack | 1 | $7.29 | https://www.amazon.com/dp/B0D1P1BM4S | need 2, pack of 10 |
