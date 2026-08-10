@@ -1,0 +1,74 @@
+# B2-EMO Sourcing — Amazon links (verified 2026-08-10)
+
+All listings checked live: shown with price and stock state as of today. Prices/stock drift —
+items flagged **low stock** had "Only N left" warnings. Nothing has been purchased.
+
+## Bearings, rods, balls
+
+| Item | Buy | Qty | Price | Link | Notes |
+|---|---|---|---|---|---|
+| MR104ZZ 4×10×4 | XIKE 10-pack | **4 packs** | $9.99/pk | https://www.amazon.com/dp/B09D3FQLYX | in stock, fast ship |
+| 686ZZ 6×13×5 | uxcell 10-pack | **3 packs** | $9.19/pk | https://www.amazon.com/dp/B0FSRSTZW2 | low stock (17 left) |
+| 6802-2RS 15×24×5 | 10-pack | 1 | $7.29 | https://www.amazon.com/dp/B0D1P1BM4S | need 2, pack of 10 |
+| 6704ZZ 20×27×4 | uxcell 4-pack | 1 | $9.19 | https://www.amazon.com/dp/B0FY5MZTC3 | need 2 (stacked) |
+| AXK1730 + AS washers | uxcell 4 sets | 1 | $6.69 | https://www.amazon.com/dp/B0G2QQR9PM | low stock (11 left) |
+| F6-14M thrust 6×14×5 | uxcell 8-pack | 1 | $8.89 | https://www.amazon.com/dp/B0F6XTM6MN | in stock |
+| 8 mm bearing balls | uxcell 25-pack 304SS | 1 | $6.49 | https://www.amazon.com/dp/B07YKNZJP5 | need 12 |
+| 4 mm steel rod 450 mm | MECCANIXITY | 1 | $18.69 | https://www.amazon.com/dp/B0B4R49HYH | **low stock (4 left)**; longest cut 360 mm fits. Alt 405 mm: B0CLGT9XQF $12.99 |
+
+## Fasteners
+
+| Item | Buy | Price | Link | Notes |
+|---|---|---|---|---|
+| M4 assortment (6–30 mm + nuts) | 330-pc kit | $7.99 | https://www.amazon.com/dp/B0F8HTM313 | covers all M4 except the single M4×40 — grab a 10-pk or local |
+| M6 long (30/35/40/45/50) | assortment | $9.99 | https://www.amazon.com/dp/B0D7V5GL11 | low stock (11 left); use 50 where plan says 55 |
+| M6 short + nuts + washers (and spare M4/M5) | 1220-pc M3–M6 combo | $22.99 | https://www.amazon.com/dp/B0FG2964F5 | covers M6×12–25 range |
+| M6 square nuts | 30-pack 304SS | $5.99 | https://www.amazon.com/dp/B0H1BV6B58 | low stock (15 left); need 2 |
+| M6 threaded inserts | 50-pc brass knurled | $4.29 | https://www.amazon.com/dp/B0FJY8RD5S | **epoxy-in** (resin!) |
+| M6 nylon spacers | Vibit 150-pc, 10 lengths | $9.49 | https://www.amazon.com/dp/B0FXL1Q969 | need 22 |
+
+## Actuators
+
+| Item | Buy | Qty | Price | Link | Notes |
+|---|---|---|---|---|---|
+| 25 kg digital servos | DS3225 **4-pack** | 1 | $51.99 | https://www.amazon.com/dp/B0D6RFFLPK | low stock (13 left). One SKU for all 4 positions (ext, splay, neck, face) — head pair is overkill but commonality wins |
+| Drive motors | **JGA25-371 encoder, select "60RPM_12V"** | **4** | $21.86 ea | https://www.amazon.com/dp/B0H4LLW2F4 | in stock, ships 4–5 days. MUST pick the 60RPM_12V variant |
+
+## Power & control electronics
+
+| Item | Buy | Price | Link | Notes |
+|---|---|---|---|---|
+| ESP32-S3 devkit | Hosyond N16R8 3-pack | $18.99 | https://www.amazon.com/dp/B0F5QCK6X5 | spares for other projects |
+| DRV8871 drivers | 5-pack | $15.99 | https://www.amazon.com/dp/B0GF71LMRH | need 4, 5th is spare |
+| 3S LiPo 2200 mAh XT60 | OVONIC 35C | $34.99 | https://www.amazon.com/dp/B08R72ZF6N | in stock |
+| Balance charger | B6 AC 80W (1S–6S) | $37.60 | https://www.amazon.com/dp/B0G7H2JPL3 | low stock (16 left); cheap alt B0FPDJ5Q57 $16.99 |
+| Servo-rail UBEC | 8 A cont / 12 A max, 5 V/6 V select, 2–6S | $18.98 | https://www.amazon.com/dp/B07DD9L6P6 | set to **6 V**. (The "10A" ZTW B071CHGWRM is 6 A continuous — this one's actually beefier) |
+| 5 V / 3 A buck, USB-C out | PlusRoc 12/24→5 V | $8.99 | https://www.amazon.com/dp/B09DGDQ48H | powers the Pi via its USB-C directly |
+| Slide switches | 110-pc SPDT kit | $8.99 | https://www.amazon.com/dp/B0FNK8B1YV | need 3 |
+| Silicone wire | BNTECHGO 22 AWG 10-color | $13.28 | https://www.amazon.com/dp/B01M0O1NXM | add 18 AWG for battery/servo rail (same brand) |
+| JST-XH kit | 2/3/4-pin pre-crimped | $18.39 | https://www.amazon.com/dp/B09SX5JWRV | low stock (6 left); alt B0HBXHCF2P $7.99 |
+
+## Senses & voice
+
+| Item | Buy | Price | Link | Notes |
+|---|---|---|---|---|
+| **Raspberry Pi Zero 2 W** | **NOT Amazon** — only $80+ kits there | ~$15–20 | pishop.us / adafruit.com / canakit.com | the one off-Amazon item; add a 32 GB microSD |
+| Pi Camera Module 3 | SainSmart | $35.99 | https://www.amazon.com/dp/B0GS5MNHJB | official is ~$25 at PiShop — bundle with the Pi order. Needs Zero-size CSI cable (often included; verify) |
+| Eye LED ring | 12-bit WS2812 ring | $8.99 | https://www.amazon.com/dp/B0C7CFQXY3 | verify ring OD clears printed Pupil bore |
+| I2S mic | ICS-43434 breakout | $12.89 | https://www.amazon.com/dp/B0FMDGRM8F | alt: Adafruit SPH0645 B06XNL2GBW $11.93 |
+| I2S amp | MAX98357A 2-pack | $6.88 | https://www.amazon.com/dp/B0DPJRLMDJ | in stock |
+| Speaker 40 mm 4 Ω 3 W | Gikfun | $8.99 | https://www.amazon.com/dp/B01LN8ONG4 | in stock |
+| ToF | VL53L5CX-SATEL (official ST) | $31.66 | https://www.amazon.com/dp/B0BGJ3GVHR | in stock; clone alt B0GSFPCX1X $17.99 (3 left) |
+| IMU | BNO085 module | $20.49 | https://www.amazon.com/dp/B0CDGZMLPP | in stock |
+| Current sensor | HiLetgo INA219 2-pack | $8.19 | https://www.amazon.com/dp/B07VL8NY32 | in stock |
+
+## Consumables (generic — any listing works)
+
+JB Weld or 30-min epoxy (inserts) · blue threadlocker · PTFE/silicone grease (gears) ·
+small zipties · 32 GB microSD (Pi)
+
+---
+
+**Rough total: ~$620–680** including the off-Amazon Pi + camera (unverified estimate — cart it for the real number).
+
+Ordering priority if splitting: motors (4–5 day ship) + servos + bearings first (build-blockers with low-stock flags), electronics second.
