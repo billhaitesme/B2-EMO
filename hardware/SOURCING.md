@@ -83,10 +83,9 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 
 | Item | Buy | Price | Link | Notes |
 |---|---|---|---|---|
-| **Raspberry Pi Zero 2 W** | **Digi-Key US — $15, in stock** (verified via rpilocator 2026-08-10; PiShop US/Adafruit dry since early 2026, hence Amazon's $80 scalper kits) | $15 ×2 (spare) | digikey.com, SKU SC0510 | EU fallbacks in stock: The Pi Hut £14.40, BerryBase €17.90, Kubii €18, Botland ~€17 — all ship to Norway. Add a 32 GB microSD. NOT "Zero W" / "Pico 2 W" — name traps |
-| Pi Camera Module 3 → **SainSmart IMX708 120° wide** | includes BOTH cables incl. 22-pin Zero CSI | $35.99 | https://www.amazon.com/dp/B0GS5MNHJB (120° variant) | 120° NOT 152° — recessed pupil bore clips ultra-wide FOV; head articulation covers the rest. Setup: `dtoverlay=imx708` in config.txt |
+| **Head brain: Seeed XIAO ESP32S3 Sense** (camera + mic onboard) | replaces Pi Zero 2 W + IMX708 + I2S mic — **Pi drought pivot 2026-08-10** (Digi-Key = 54-wk lead, Pi Hut/US resellers sold out; rpilocator reports were stale) | ~$23.99 | https://www.amazon.com/dp/B0C69FFVHH (verify title says "Sense" — the ~$17 variant has NO camera) | VGA–SVGA MJPEG + audio streaming; optional $6 threaded 120° OV2640 lens. Upgrade path: Pi Zero 2 W (SKU SC0510/SC1176) + SainSmart IMX708 120° (B0GS5MNHJB) via new head tray if stock returns |
+| ~~ICS-43434 I2S mic~~ | DROPPED — mic is onboard the XIAO Sense | — | — | |
 | Eye LED ring | 12-bit WS2812 ring | $8.99 | https://www.amazon.com/dp/B0C7CFQXY3 | verify ring OD clears printed Pupil bore |
-| I2S mic | ICS-43434 breakout | $12.89 | https://www.amazon.com/dp/B0FMDGRM8F | alt: Adafruit SPH0645 B06XNL2GBW $11.93 |
 | I2S amp | MAX98357A 2-pack | $6.88 | https://www.amazon.com/dp/B0DPJRLMDJ | in stock |
 | Speaker 40 mm 4 Ω 3 W | Gikfun | $8.99 | https://www.amazon.com/dp/B01LN8ONG4 | in stock |
 | ~~ToF~~ | ~~VL53L5CX-SATEL~~ SKIP — 3× owned VL53L0X (see skip table) | — | — | upgrade path later: VL53L5CX-SATEL B0BGJ3GVHR $31.66 |
