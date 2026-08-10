@@ -71,8 +71,9 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 |---|---|---|---|---|
 | ESP32-S3 devkit | Hosyond N16R8 3-pack | $18.99 | https://www.amazon.com/dp/B0F5QCK6X5 | spares for other projects. **Zero-$ alt:** duck's 2nd DevKitC-32E is likely spare (Heltec V3 took the handheld role) — works as base brain with ~zero GPIO slack (needs ~26 pins, classic ESP32 has ~25 usable; 8 PCNT units though). S3 recommended for pin headroom |
 | DRV8871 drivers | 5-pack | $15.99 | https://www.amazon.com/dp/B0GF71LMRH | need 4, 5th is spare |
-| **3S LiPo — OVONIC 3000 mAh 130C XT60 2-pack** (DECIDED from Bill's listing) | 110.5×35.5×26.5 mm, 200 g, soft pack | ~$70/2-pack | (Bill's screenshot 2026-08-11) | fits bay estimate w/ margin; hot-swap pair; 33.3 Wh = carry-on legal; charge ≤1C on the B6 balance charger. Superseded alt: 2200 35C B08R72ZF6N |
-| Balance charger | B6 AC 80W (1S–6S) | $37.60 | https://www.amazon.com/dp/B0G7H2JPL3 | low stock (16 left); cheap alt B0FPDJ5Q57 $16.99 |
+| **3S li-ion pack w/ BMS** (SELF-DOCKING decision 2026-08-11 — supersedes OVONIC LiPo pair + B6 charger) | 3S2P 18650, ≥5000 mAh, **BMS ≥20 A**, XT60 | ~$30–45 | AliExpress commodity — search "3S 11.1V 18650 battery pack BMS XT60" | verify dims vs printed bay (est. ≤95×125×40); BMS = safe unattended charging |
+| **USB-C PD 3S charge board** | IP2366/IP2368-class, set 12.6 V | ~$10 | AliExpress — "IP2368 USB-C PD 100W 3S charge board" | feeds from face USB-C port OR dock pads (diode-OR); docked-idle net-charges without power-path circuitry |
+| **Dock hardware** | spring-pin/pogo contacts + brass pad stock + 15 V current-limited supply | ~$15–20 | AliExpress / local | dock body is printed; ArUco marker is a piece of paper. Underside pad recesses + face USB-C cutout go into shells BEFORE printing |
 | Servo-rail UBEC | 8 A cont / 12 A max, 5 V/6 V select, 2–6S | $18.98 | https://www.amazon.com/dp/B07DD9L6P6 | set to **6 V**. (The "10A" ZTW B071CHGWRM is 6 A continuous — this one's actually beefier) |
 | 5 V / 3 A buck, USB-C out | PlusRoc 12/24→5 V | $8.99 | https://www.amazon.com/dp/B09DGDQ48H | powers the Pi via its USB-C directly |
 | Slide switches | 110-pc SPDT kit | $8.99 | https://www.amazon.com/dp/B0FNK8B1YV | need 3 |
