@@ -54,7 +54,7 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 | Item | Buy | Qty | Price | Link | Notes |
 |---|---|---|---|---|---|
 | **35 kg digital servos** (all 4 positions) | DS3235MG **2-pack ×2** | 2 packs | $30.99/pk | https://www.amazon.com/dp/B0G7JP3YR8 | in stock; 4.8–6.8 V ✓ 6 V rail. $10 over the DS3225 4-pack buys margin past the ×16 worst case on the extension axis (math audit, plan §5). Superseded alt: DS3225 4-pack B0D6RFFLPK $51.99 |
-| Drive motors | **JGA25-371 encoder, select "60RPM_12V"** | **4** | $21.86 ea | https://www.amazon.com/dp/B0H4LLW2F4 | in stock, ships 4–5 days. MUST pick the 60RPM_12V variant |
+| Drive motors | **JGA25-371 encoder, select "35RPM_12V"** (46RPM for more speed headroom) | **4** | ~$21.86 ea | https://www.amazon.com/dp/B0H4LLW2F4 | in stock, ships 4–5 days. Spec table: family torque 0.5–8 kg·cm, ≤750 mA cont. — 35 RPM ≈ 5.4 kg·cm est. (>2× margin, scale-true 0.147 m/s); 60 RPM was only ~2.4–3.9 est., too thin |
 
 ## Power & control electronics
 
