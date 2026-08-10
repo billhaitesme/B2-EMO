@@ -83,8 +83,8 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 
 | Item | Buy | Price | Link | Notes |
 |---|---|---|---|---|
-| **Raspberry Pi Zero 2 W** | **NOT Amazon** — only $80+ kits there | ~$15–20 | pishop.us / adafruit.com / canakit.com | the one off-Amazon item; add a 32 GB microSD |
-| Pi Camera Module 3 | SainSmart | $35.99 | https://www.amazon.com/dp/B0GS5MNHJB | official is ~$25 at PiShop — bundle with the Pi order. Needs Zero-size CSI cable (often included; verify) |
+| **Raspberry Pi Zero 2 W** | **Digi-Key US — $15, in stock** (verified via rpilocator 2026-08-10; PiShop US/Adafruit dry since early 2026, hence Amazon's $80 scalper kits) | $15 ×2 (spare) | digikey.com, SKU SC0510 | EU fallbacks in stock: The Pi Hut £14.40, BerryBase €17.90, Kubii €18, Botland ~€17 — all ship to Norway. Add a 32 GB microSD. NOT "Zero W" / "Pico 2 W" — name traps |
+| Pi Camera Module 3 → **SainSmart IMX708 120° wide** | includes BOTH cables incl. 22-pin Zero CSI | $35.99 | https://www.amazon.com/dp/B0GS5MNHJB (120° variant) | 120° NOT 152° — recessed pupil bore clips ultra-wide FOV; head articulation covers the rest. Setup: `dtoverlay=imx708` in config.txt |
 | Eye LED ring | 12-bit WS2812 ring | $8.99 | https://www.amazon.com/dp/B0C7CFQXY3 | verify ring OD clears printed Pupil bore |
 | I2S mic | ICS-43434 breakout | $12.89 | https://www.amazon.com/dp/B0FMDGRM8F | alt: Adafruit SPH0645 B06XNL2GBW $11.93 |
 | I2S amp | MAX98357A 2-pack | $6.88 | https://www.amazon.com/dp/B0DPJRLMDJ | in stock |
