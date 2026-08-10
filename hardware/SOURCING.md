@@ -1,4 +1,13 @@
-# B2-EMO Sourcing — Amazon links (verified 2026-08-10)
+# B2-EMO Sourcing — Amazon US links (verified 2026-08-10)
+
+> **SHIPPING TO NORWAY (decided 2026-08-10):** don't ship these US listings internationally — per-item
+> import/shipping fees (~$14/parcel) roughly double the budget. Use this sheet as the **spec sheet**
+> (part numbers, variants, quantities are final) and buy via: **AliExpress VOEC sellers** for all generic
+> hardware (bearings, motors — JGA25-371 46RPM_12V, DS3235 ×4, mecanum 80 mm w/ 4 mm couplings, drivers,
+> power, JST/wire), an **official EU Pi reseller** (The Pi Hut etc.) for Pi Zero 2 W + Camera Module 3,
+> and a **Norwegian shop for the 3S LiPo + charger** (lithium doesn't ship internationally). Keep each
+> AliExpress order under ~3000 NOK for clean VOEC VAT handling. Biltema/Clas Ohlson for fastener gaps.
+> US low-stock flags below are moot on AliExpress.
 
 All listings checked live: shown with price and stock state as of today. Prices/stock drift —
 items flagged **low stock** had "Only N left" warnings. Nothing has been purchased.
