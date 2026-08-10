@@ -111,8 +111,8 @@ Two-brain split (mirrors the stock design, which put the Feather M0 in the head)
 
 1. **Buy drivetrain hardware first** — shims/adapters get designed around measured parts.
 2. Tolerance pair at 200% → tune horizontal expansion.
-3. **Base subsystem** as proving ground: driveshaft + splay servo + ONE complete omni wheel (Omni Hub + 8 rollers + MR104s). Validate splay under load before printing the other 88 roller parts.
-4. Remaining omni wheels (the grind: 96 printed parts, 32 bearings).
+3. **Base subsystem** as proving ground: driveshaft + splay servo + one boot with a mecanum direct-mounted. Fit-check wheel vs Boot_Cover; validate splay under load.
+4. **WEIGH-IN checkpoint at base assembly** (before shells): mecanum wheels/JGA25 gearboxes are comfortable to ~4.5 kg total (no published wheel rating — class-typical duty, ~1.1 kg/wheel). If heavier: add outboard support bearing in the boot (design already has bearing bosses there), or swap to the 75 mm aluminum omnis (metal hub, higher load class).
 5. **Extension mechanism** with the 25 kg servo — bench-test lifting the real (weighed) upper-body mass before committing to shells.
 6. Head (neck/face servos, eye LED), then shells, then final assembly per guide Part 4.
 
