@@ -14,6 +14,10 @@ items flagged **low stock** had "Only N left" warnings. Nothing has been purchas
 | Eye LED (optional swap) | 7 spare CHANZON 1 W warm-white LEDs | warm glow behind pupil instead of NeoPixel ring |
 | E-stop MOSFET | 5 spare MTDELE dual-MOSFET modules (duck uses 1 of 6) | adopt the duck's wireless e-stop pattern; Heltec V3 handheld can serve both robots |
 | Extension end-stop | 26 spare roller-lever snap switches (duck uses 4 of 30) | homing/limit switch for the extension mechanism |
+| ToF sensors | **owned: 5× VL53L0X** (March order) | use 3: front L/R obstacle + 1 down-tilted cliff sensor; skip the $31.66 VL53L5CX |
+| Slide switches | SunFounder Raphael + Elite Explorer kits (verify contents) | soft skip; 2× pockets take any small switch with a shim |
+| Signal wiring | ELEGOO 120-pc Dupont + kit ribbons | buy only 18 AWG silicone for battery/servo power rail |
+| E-stop handheld | **owned: Heltec ESP32 LoRa V3** (July order, confirmed) | + 2× RAK WisBlock Meshtastic nodes in bin — optional out-of-band LoRa telemetry/e-stop channel |
 
 Do NOT borrow from the duck: VL53L5CX pair (both allocated), BNO055 (duck firmware requires it), LD19 lidar, ESP32 DevKitC pair (duck + e-stop handheld). Duck runs 2S li-ion with its own USB chargers — no overlap with the 3S LiPo/charger below.
 
@@ -74,7 +78,7 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 | I2S mic | ICS-43434 breakout | $12.89 | https://www.amazon.com/dp/B0FMDGRM8F | alt: Adafruit SPH0645 B06XNL2GBW $11.93 |
 | I2S amp | MAX98357A 2-pack | $6.88 | https://www.amazon.com/dp/B0DPJRLMDJ | in stock |
 | Speaker 40 mm 4 Ω 3 W | Gikfun | $8.99 | https://www.amazon.com/dp/B01LN8ONG4 | in stock |
-| ToF | VL53L5CX-SATEL (official ST) | $31.66 | https://www.amazon.com/dp/B0BGJ3GVHR | in stock; clone alt B0GSFPCX1X $17.99 (3 left) |
+| ~~ToF~~ | ~~VL53L5CX-SATEL~~ SKIP — 3× owned VL53L0X (see skip table) | — | — | upgrade path later: VL53L5CX-SATEL B0BGJ3GVHR $31.66 |
 | IMU | BNO085 module | $20.49 | https://www.amazon.com/dp/B0CDGZMLPP | in stock |
 | Current sensor | HiLetgo INA219 2-pack | $8.19 | https://www.amazon.com/dp/B07VL8NY32 | in stock |
 
@@ -85,6 +89,6 @@ small zipties · 32 GB microSD (Pi)
 
 ---
 
-**Rough total: ~$620–680** including the off-Amazon Pi + camera (unverified estimate — cart it for the real number).
+**Rough total: ~$530–590** after all owned-parts skips, including the off-Amazon Pi + camera (unverified estimate — cart it for the real number).
 
 Ordering priority if splitting: motors (4–5 day ship) + servos + bearings first (build-blockers with low-stock flags), electronics second.
