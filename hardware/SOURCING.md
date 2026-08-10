@@ -3,6 +3,22 @@
 All listings checked live: shown with price and stock state as of today. Prices/stock drift —
 items flagged **low stock** had "Only N left" warnings. Nothing has been purchased.
 
+## SKIP — covered by owned parts / Opened_Duck order spares (cross-checked vs the duck BOM 2026-08-10)
+
+| B2-EMO line | Covered by | Note |
+|---|---|---|
+| MAX98357A amp | duck order 2-pack (duck uses 1) | — |
+| 40 mm 4Ω 3 W speaker | duck order Gikfun 2-pack (duck uses 1) | — |
+| JST-XH kit | duck order Didamx pre-crimped kit | — |
+| 5 V buck (Pi power) | duck order ZORZA 5 V 5 A UBEC 2-pack — 2nd unit is the duck's spare | cannibalizes the duck's backup |
+| Eye LED (optional swap) | 7 spare CHANZON 1 W warm-white LEDs | warm glow behind pupil instead of NeoPixel ring |
+| E-stop MOSFET | 5 spare MTDELE dual-MOSFET modules (duck uses 1 of 6) | adopt the duck's wireless e-stop pattern; Heltec V3 handheld can serve both robots |
+| Extension end-stop | 26 spare roller-lever snap switches (duck uses 4 of 30) | homing/limit switch for the extension mechanism |
+
+Do NOT borrow from the duck: VL53L5CX pair (both allocated), BNO055 (duck firmware requires it), LD19 lidar, ESP32 DevKitC pair (duck + e-stop handheld). Duck runs 2S li-ion with its own USB chargers — no overlap with the 3S LiPo/charger below.
+
+Still unreconciled against the parts-bin kits (likely already owned): slide switches, silicone wire, spare microSD.
+
 ## Bearings, rods, balls
 
 | Item | Buy | Qty | Price | Link | Notes |
