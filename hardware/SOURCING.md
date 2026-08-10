@@ -27,7 +27,8 @@ Still unreconciled against the parts-bin kits (likely already owned): slide swit
 
 | Item | Buy | Qty | Price | Link | Notes |
 |---|---|---|---|---|---|
-| MR104ZZ 4×10×4 | XIKE 10-pack | **4 packs** | $9.99/pk | https://www.amazon.com/dp/B09D3FQLYX | in stock, fast ship |
+| **80 mm mecanum wheels ×4 (2L+2R)** | SmaringRobot set — **select "80mm Wheel + 5mm Coupling"**, NOT 97 mm | 1 set | ~$30–40 | (listing from Bill's screenshots 2026-08-10; 97mm variant showed 5 left) | replaces printed omni wheels + DC Gears — direct drive on JGA25 shaft. Add K&S 4 mm ID/5 mm OD brass tube (sleeve 4 mm D shaft to 5 mm coupling bore). Fit-check vs Boot_Cover |
+| ~~MR104ZZ 4×10×4~~ | HOLD — only needed for printed rollers (fallback path) | — | $9.99/pk ×4 | https://www.amazon.com/dp/B09D3FQLYX | buy only if mecanum swap fails fit-check |
 | 686ZZ 6×13×5 | uxcell 10-pack | **3 packs** | $9.19/pk | https://www.amazon.com/dp/B0FSRSTZW2 | low stock (17 left) |
 | 6802-2RS 15×24×5 | 10-pack | 1 | $7.29 | https://www.amazon.com/dp/B0D1P1BM4S | need 2, pack of 10 |
 | 6704ZZ 20×27×4 | uxcell 4-pack | 1 | $9.19 | https://www.amazon.com/dp/B0FY5MZTC3 | need 2 (stacked) |
