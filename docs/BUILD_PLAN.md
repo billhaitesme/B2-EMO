@@ -87,7 +87,15 @@ Mass scales ×8, lever arms ×2 → torque ≈ ×16 vs stock ES08MA (~1.7 kg·cm
 | ES08MA II ×2 (neck, face) | head articulation | MG996R/DS3218-class (10–20 kg·cm) |
 | N20 90:1 6 V 35 RPM ×4 | drive | **25 mm gearmotors** (25GA/JGA25-370, 12 V, ~40–80 RPM). Wheel dia doubles, so similar RPM ≈ similar-or-faster ground speed. |
 
-Fit notes: 2× ES08MA pocket ≈ 46×23×48 — a standard servo (≈40×20×40) fits with printed shims, no remodel. Printed gears index onto scaled micro-servo horns — adapt by bolting gears to standard round horns (drill the gear, M3 screws into horn). 25GA body (Ø24–25) ≈ the 2× N20 pocket; shaft is 4 mm vs the DC Gear's scaled 6 mm bore → printed/brass 4→6 sleeve.
+Fit notes: 2× ES08MA pocket ≈ 46×23×48 — a standard servo (≈40×20×40) fits with printed shims, no remodel. Printed gears index onto scaled micro-servo horns — adapt by bolting gears to standard round horns (drill the gear, M3 screws into horn). 25GA body (Ø24–25) ≈ the 2× N20 pocket; direct wheel coupling (mecanum decision) removes the DC Gear bore question.
+
+### Math audit (2026-08-10)
+
+- Scaling law: gravity torque ∝ L⁴ → ×16 vs stock ES08MA (~2 kg·cm class @6 V) → worst-case scaled equivalent ~32 kg·cm **at 100% stock utilization** (utilization unknowable without instrumenting the toy).
+- DS3225 on 6 V rail ≈ 24 kg·cm → covers stock utilization ≤ ~75%. **Extension axis is the tight one** — the bench-test checkpoint is the controlling check; DS3235 (~35 kg·cm, same case) is the cheap-insurance swap if avoiding a re-order cycle matters.
+- Drive, 5 kg upper-bound on 80 mm wheels: worst combined case (carpet + accel + mecanum strafe scrub, 10° threshold) ≈ 2–2.5 kg·cm/wheel. JGA25 60 RPM class typically rated 4–6 kg·cm → ~2× margin. **VERIFY the rated-torque table on the listing at order time — "typical" is not a spec.**
+- Speed: 60 RPM × 80 mm = 0.25 m/s ≈ 2× scale-equivalent of stock pace — PWM down as desired.
+- UBEC: worst servo transient ~7–8 A vs 8 A cont/12 A peak ✓. DRV8871 3.6 A vs motor stall ~2.5–3.5 A ✓ (note: breakout ILIM resistor often ships ~2 A — raise if climb torque feels capped). Encoders: 4× quadrature = ESP32-S3's 4 PCNT units exactly ✓. Battery: ~2.5–3.5 A avg → ~40+ min per 2200 mAh (estimate).
 
 ## 6. Electronics — go straight to the autonomy stack
 
