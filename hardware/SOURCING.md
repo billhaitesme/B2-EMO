@@ -1,5 +1,11 @@
 # B2-EMO Sourcing — Amazon US links (verified 2026-08-10)
 
+> **ORDER PLACED 2026-08-10** (#112-9801838-2880239, $467.84) — 24/28 lines correct, audited against this sheet.
+> Battery SETTLED: elxjar 11.1 V 5200 mAh 2-pack purchased (honest 2600/cell; weigh ~300 g on arrival, re-terminate MTA-100→XT60). POLENGHI Ali buy unnecessary.
+> CANCEL: JST-XH kit, MAX98357, 5 V buck (duck-covered, ~$35). Swap 22 AWG → 18 AWG. Soft: slide switches, WS2812 rings.
+> STILL TO ADD: 18 AWG silicone wire, 2× SR540/SS54 Schottky (≥3 A) for charge diode-OR. Separate orders: 686ZZ ×2 + M6 long kit + XIAO Sense ✓.
+> Remaining on AliExpress: JGA25-371 encoder 46RPM_12V ×4, 4 mm rod (ordered), misc per Norway strategy.
+
 > **SHIPPING TO NORWAY (decided 2026-08-10):** don't ship these US listings internationally — per-item
 > import/shipping fees (~$14/parcel) roughly double the budget. Use this sheet as the **spec sheet**
 > (part numbers, variants, quantities are final) and buy via: **AliExpress VOEC sellers** for all generic
