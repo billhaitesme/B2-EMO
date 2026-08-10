@@ -123,6 +123,15 @@ Two-brain split (mirrors the stock design, which put the Feather M0 in the head)
 - **Expressiveness order of operations:** 2-DOF head + host-side motion timing (easing, hesitation, slow droops via OMEGA-ARC) first — software soul before hardware axes.
 - **Parked upgrade — 3rd DOF (roll/lean):** the "puppy tilt" that carries B2's screen acting; contained mod between Face Mount and face gear plate. Study the Ferreira "Pro" head mechanism (Baddeley Patreon) when the walking droid is done.
 
+## 6c. Lessons from the full-scale archive (Baddeley/Hebel/Andrews, reviewed 2026-08-10)
+
+Full-scale body rings ≈ 370–404 mm (2× our droid — toy → ours → full-scale each double). Validations: they run 35 kg Annimos servos (our DS3235 class), commercial mecanums with hub adapters (our coupling problem, their solution folder), and ESP32 control (Kyber). Imports:
+- **Magnet-mounted boot covers** (their foot-skin pattern) — tool-free service access; decide before printing boots.
+- **Flex-link servo arms** ("ServoLiftArm-Flex" pattern) — printed compliant links between splay/extension servos and gears; shock absorption for resin teeth.
+- **Gear-linked lift = named fallback** if extension servo labors at bench test (their ReducedPowerDrawLiftMod solves static-hold heat/draw mechanically; our first line stays retract-when-idle firmware).
+- **Warning paid for at full scale:** their printed ring-drive gear FAILED under load → aluminum Sonic Hub replacement. Solid-resin gear rules + tolerance test are not optional.
+- Reference library for phase 2: head mech (360° on 140 mm lazy susan + 6805 ×4, linear-rail travel, lightweight LED head, vacuform lens puck) lives in the archive for the expression-pack upgrade.
+
 ## 7. Build order
 
 1. **Buy drivetrain hardware first** — shims/adapters get designed around measured parts.
